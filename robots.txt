@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamalyojana.free.nf/sitemap.xml
